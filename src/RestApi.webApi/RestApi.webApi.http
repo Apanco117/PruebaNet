@@ -1,0 +1,6 @@
+@RestApi.webApi_HostAddress = http://localhost:5236
+
+GET {{RestApi.webApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
